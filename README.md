@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on<br>👯 I’m looking to collaborate on<br>🤝 I’m looking for help with<br>🌱 I’m currently learning<br>💬 Ask me about<br>⚡ Fun fact
+🔭 I’m currently working on<br>Driving digital transformation initiatives and enterprise solutions at Axienta Business Consulting, enabling businesses to optimize performance through technology.<br><br>👯 I’m looking to collaborate on<br>Innovative consulting projects, enterprise applications, and scalable business solutions that create real impact.<br><br>🤝 I’m looking for help with<br>Advanced analytics, AI-driven insights, and emerging technologies to enhance business decision-making.<br><br>🌱 I’m currently learning<br>Latest trends in digital transformation, cloud platforms, and intelligent automation strategies.<br><br>💬 Ask me about<br>Business consulting, process optimization, enterprise systems, and tech-driven growth.<br><br>⚡ Fun fact<br>I enjoy simplifying complex business problems into smart, practical solutions.
 
 
 ## 🌐 Socials:
